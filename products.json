@@ -1,0 +1,52 @@
+[
+  {
+    "product_id": "P101",
+    "name": "Laptop",
+    "stock": 5
+  },
+  {
+    "product_id": "P102",
+    "name": "Mouse",
+    "stock": 10
+  },
+  {
+    "product_id": "P103",
+    "name": "Keyboard",
+    "stock": 1
+  },
+  {
+    "product_id": "P104",
+    "name": "USB",
+    "stock": 3
+  },
+  {
+    "product_id": "P105",
+    "name": "Pendrive",
+    "stock": 15
+  },
+  {
+    "product_id": "P106",
+    "name": "Powerbank",
+    "stock": 2
+  },
+  {
+    "product_id": "P107",
+    "name": "SD Card",
+    "stock": 11
+  },
+  {
+    "product_id": "P108",
+    "name": "CPU",
+    "stock": 2
+  },
+  {
+    "product_id": "P109",
+    "name": "Monitor",
+    "stock": 2
+  },
+  {
+    "product_id": "P110",
+    "name": "Broadband Wifi",
+    "stock": 4
+  }
+]
